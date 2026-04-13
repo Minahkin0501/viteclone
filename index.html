@@ -1,25 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="minah.css">
+    <title>Vite</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <script src="https://kit.fontawesome.com/add448d7f2.js" crossorigin="anonymous"></script>
 </head>
-<body>
+<body style="overflow: auto;">
+    <div id="mobile-drawer" class="mobile-drawer">
+        <div>
+            <div class="drawer-top-bar">
+                <img src="media/vite-light.t8GCa_VF.svg" alt="Vite" class="drawer-logo">
+                <div class="drawer-controls">
+                    <img src="media/search_26dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt="Search" class="drawer-search">
+                    <button id="close-drawer" class="drawer-close-btn">
+                        <img src="media/close_26dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt="Close Menu" class="close-icon-img">
+                    </button>
+                </div>
+            </div>
+
+            <nav class="drawer-content">
+                <div class="titi">
+                    <br><br><br><a href="#" class="drawer-link">Guide</a><br><br>
+                    <a href="#" class="drawer-link">Config</a><br><br>
+                    <a href="#" class="drawer-link">Plugins</a><br><br>
+                </div>
+                <br>
+                <div class="drawer-expandable">
+                    <span>Resources</span>
+                    <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt="">
+                </div><br><br>
+                
+                <div class="drawer-expandable">
+                    <span>v8.0.5</span>
+                    <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt="">
+                </div><br><br><br><br>
+
+                <div class="drawer-bottom">
+                    <div class="drawer-expandable language-opt">
+                        <span>Language</span>
+                        <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt="">
+                    </div><br><br><br>
+                    <div class="drawer-socials">
+                        <img src="media/git.svg" alt="GitHub">
+                        <img src="media/butter.svg" alt="Bluesky">
+                        <img src="media/download (3).svg" alt="X">
+                    </div>
+                </div>
+            </nav>
+        </div>
     </div>
     <header class="px-3 px-lg-3 px-xl-3">
-        <div class="div1">
-            <div class="div2">
-                <img src="Media/media p/vite-light.t8GCa_VF.svg" alt="" class="img1">
+        <div class="kin1">
+            <div class="kin2">
+                <img src="media/vite-light.t8GCa_VF.svg" alt="" class="img1">
                 <p class="p1">Guide</p>
                 <p>Config</p>
                 <p>Plugins</p>
                 <nav class="navbar">
                     <ul class="nav-links">
                         <li class="dropdown">
-                        <button class="dropdown-trigger">Resources <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></button>
+                        <button class="dropdown-trigger">Resources <i class="fa-solid fa-angle-down"></i><img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></button>
                         <ul class="dropdown-menu">
                             <li><a href="#">Team</a></li>
                             <li><a href="#">Blog</a></li>
@@ -40,7 +82,7 @@
                 <nav class="navbar">
                     <ul class="nav-links">
                         <li class="dropdown">
-                        <button class="dropdown-trigger">v8.0.2 <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></button>
+                        <button class="dropdown-trigger">v8.0.5 <i class="fa-solid fa-angle-down"></i><img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></button>
                         <ul class="dropdown-menu">
                             <li><a href="#">Changelog</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
                             <li><a href="#">Contributing</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
@@ -56,7 +98,7 @@
                     </ul>
                 </nav>
             </div>
-            <div class="div3">
+            <div class="kin3">
                 <button class="search-bar">
                     <div class="search-left">
                         <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24">
@@ -64,31 +106,81 @@
                         </svg>
                         <span>Search</span>
                     </div>  
+                    <div class="search-right">
+                        <kbd>Ctrl</kbd>
+                        <kbd>K</kbd>
+                    </div>
                 </button>
+                <nav class="navbar1">
+                    <ul class="nav-links">
+                        <li class="dropdown">
+                        <button class="dropdown-trigger"><img src="media/language_chinese_dayi_27dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt=""><i class="fa-solid fa-angle-down"></i> <img src="media/keyboard_arrow_down_17dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></button>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">English</a></li>
+                            <li><a href="#">简体中文</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">日本語</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Español</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Português</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">한국어</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Deutsch</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">فارسی</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                        </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <img src="media/butter.svg" alt="" class="img2">
+                <img src="media/Screenshot 2026-03-07 144502.png" alt="" class="img3">
+                <img src="media/download x.svg" alt="" class="img3">
+                <img src="media/download (1).svg" alt="" class="img3">
+                <img src="media/git.svg" alt="" class="img3">
+                <nav class="navbar2">
+                    <ul class="nav-links">
+                        <li class="dropdown">
+                        <button class="dropdown-trigger"><img src="media/more_horiz_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="img10"></button>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">English</a></li>
+                            <li><a href="#">简体中文</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">日本語</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Español</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Português</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">한국어</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">Deutsch</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                            <li><a href="#">فارسی</a> <img src="media/arrow_outward_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.svg" alt=""></li>
+                        </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="kin301">
+                    <div>
+                        <img src="media/search_26dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        <img src="media/equal_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="img11">
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
     <main class="px-3 px-lg-3 mx-auto">
-        <div class="div4">
-            <div class="div5">
-                <div class="div9">
-                    <div class="div10">
-                        <div class="div6"><p>BY </p> <img src="media/download.svg" alt=""></div>
+        <div class="kin4">
+            <div class="kin5">
+                <div class="kin9">
+                    <div class="kin10">
+                        <div class="kin6"><p>BY </p> <img src="media/download.svg" alt=""></div>
                         <h1>The Build Tool for the Web</h1>
                         <p>Vite is a blazing fast frontend build tool powering the next generation of web applications.</p>
-                        <div class="div7">
+                        <div class="kin7">
                             <button class="btn1">Get Started</button>
                             <button class="btn2">View on GitHub</button>
                         </div>
                     </div>
                     <div class="code-container">
-                        <div class="tabs">
-                            <button class="tab active">npm</button>
-                            <button class="tab">Yarn</button>
-                            <button class="tab">pnpm</button>
-                            <button class="tab">Bun</button>
-                            <button class="tab">Deno</button>
+                        <div class="tabss">
+                            <button class="tabs active">npm</button>
+                            <button class="tabs">Yarn</button>
+                            <button class="tabs">pnpm</button>
+                            <button class="tabs">Bun</button>
+                            <button class="tabs">Deno</button>
                         </div>
-                        <div class="code-block">
+                        <div class="minah-kin">
                             <code><span class="prompt">$</span> npm create vite@latest</code>
                             <p class="p6">bash</p>
                             <button class="copy-button">
@@ -101,369 +193,455 @@
                     </div>
                 </div>
             </div>
-            <div class="div8">
-                <img src="Media/media p/css jsx.png" alt="">
+            <div class="kin8">
+                <img src="./media/download (1).png" alt="">
             </div>
         </div>
-        <div class="div11">
+        <div class="kin11">
             <p>Trusted by the world's best software teams</p>
         </div>
-        <div class="div12">
-            <div class="div13"><img src="Media/media p/openai 1.svg" alt=""></div>
-            <div class="div14"><img src="Media/media p/shopify.svg" alt=""></div>
-            <div class="div15"><img src="Media/media p/stripe.svg" alt=""></div>
-            <div class="div16"><img src="Media/media p/linear.svg" alt=""></div>
-            <div class="div17"><img src="Media/media p/clickup.svg" alt=""></div>
-            <div class="div18"><img src="Media/media p/wiz.svg" alt=""></div>
+        <div class="kin12">
+            <div class="kin13"><img src="media/openai 1.svg" alt=""></div>
+            <div class="kin14"><img src="media/shopify.svg" alt=""></div>
+            <div class="kin15"><img src="media/stripe.svg" alt=""></div>
+            <div class="kin16"><img src="media/linear.svg" alt=""></div>
+            <div class="kin17"><img src="media/clickup.svg" alt=""></div>
+            <div class="kin18"><img src="media/wiz.svg" alt=""></div>
         </div>
-        <div class="div112">
-            <div class="div119">
-                <div class="div13"><img src="media/openai.svg" alt=""></div>
-                <div class="div14"><img src="media/shopify.svg" alt=""></div>
-                <div class="div15"><img src="media/stripe.svg" alt=""></div>
-                <div class="div16"><img src="media/linear.svg" alt=""></div>
-                <div class="div17"><img src="media/clickup.svg" alt=""></div>
-                <div class="div18"><img src="media/wiz.svg" alt=""></div>
-                <div class="div113"><img src="media/openai.svg" alt=""></div>
-                <div class="div114"><img src="media/shopify.svg" alt=""></div>
-                <div class="div115"><img src="media/stripe.svg" alt=""></div>
-                <div class="div116"><img src="media/linear.svg" alt=""></div>
-                <div class="div117"><img src="media/clickup.svg" alt=""></div>
-                <div class="div118"><img src="media/wiz.svg" alt=""></div>
+        <div class="kin112">
+            <div class="kin119">
+                <div class="kin13"><img src="media/openai.svg" alt=""></div>
+                <div class="kin14"><img src="media/shopify.svg" alt=""></div>
+                <div class="kin15"><img src="media/stripe.svg" alt=""></div>
+                <div class="kin16"><img src="media/linear.svg" alt=""></div>
+                <div class="kin17"><img src="media/clickup.svg" alt=""></div>
+                <div class="kin18"><img src="media/wiz.svg" alt=""></div>
+                <div class="kin113"><img src="media/openai.svg" alt=""></div>
+                <div class="kin114"><img src="media/shopify.svg" alt=""></div>
+                <div class="kin115"><img src="media/stripe.svg" alt=""></div>
+                <div class="kin116"><img src="media/linear.svg" alt=""></div>
+                <div class="kin117"><img src="media/clickup.svg" alt=""></div>
+                <div class="kin118"><img src="media/wiz.svg" alt=""></div>
             </div>
         </div>
-        <div class="div19">
-            <div class="div20">
+
+
+        <div class="kin19">
+            <div class="kin20">
                 <h1>Redefining developer experience</h1>
                 <p>Vite makes web development enjoyable again</p>
             </div>
         </div>
-        <div class="div21">
-            <div class="div22">
-                <div class="div24">
+        <!-- <div class="kin21">
+            <div class="kin22">
+                <div class="kin24">
                     <h3>Instant Server Start</h3>
                     <p>On demand source file serving over native ESM, with blazing fast dependency pre-bundling.</p>
+                    <img src="media/vite-featurepanel-" alt="" class="img4">
                 </div>
-                <div class="div25">
-                    <img src="Media/media p/codesnippet1.jpg" alt="" class="img4">
-                    <img src="Media/media p/code snippet2.svg" alt="" class="img5">
+                <div class="kin25">
+                    <img src="media/vite-featurepanel-2-terminal.ChpAU6sR.png" alt="" class="img5">
                 </div>
             </div>
-            <div class="div23">
-                <div class="div26">
+            <div class="kin23">
+                <div class="kin26">
                     <h3>Lightning Fast HMR</h3>
                     <p>Instantly reflect changes as you save, no matter how big your app is.</p>
                 </div>
-                <div class="div27">
-                    <img src="Media/media p/vite-featurepanel-2-terminal.ChpAU6sR.png" alt="">
+                <div class="kin27">
+                    <img src="media/vite-featurepanel-2-terminal.CjMck4X1.png" alt="">
                 </div>
             </div>
         </div>
-        <div class="div28">
-            <div class="div30">
-                <div class="div24">
+        <div class="kin28">
+            <div class="kin30">
+                <div class="kin24">
                     <h3>Optimized Build</h3>
                     <p>Advanced tree-shaking, built-in minification, fine-grained chunking control powered by Rolldown.</p>
                 </div>
-                <div class="div25">
-                    <img src="Media/media p/codesnippet31.jpg" alt="" class="img4">
-                    <img src="Media/media p/vite-featurepanel-2-terminal.ChpAU6sR.png" alt="" class="img5">
+                <div class="kin25">
+                    <img src="media/vite-featurepanel-4-background.Bnx0RZk-.jpg" alt="" class="img4">
+                    <img src="media/vite-featurepanel-4-terminal.BRnxuy_J.svg" alt="" class="img5">
                 </div>
             </div>
-            <div class="div31">
-                <div class="div26">
+            <div class="kin31">
+                <div class="kin26">
                     <h3>Rich Features Out of the Box</h3>
                     <p>TypeScript, JSX, CSS, Workers, Web Assembly... and more with just a plugin away.</p>
                 </div>
-                <div class="div29">
-                    <img src="Media/media p/languageslogo (1).jpg" alt="" class="img5.5">
+                <div class="kin29">
+                    <img src="media/download (2).png" alt="">
+                </div>
+                
+            </div>
+        </div> -->
+        <div class="kin28">
+            <div class="kin30">
+                <div class="kin24">
+                    <h3>Lightning Fast HMR</h3>
+                    <p>Instantly reflect changes as you save, no matter how big your app is.</p>   
+                </div>
+                
+                <div class="d-flex justify-content-center text-center mt-4">
+                        <img src="./media/vite-featurepanel-2-terminal.ChpAU6sR.png" width="60%" alt="">
+                    </div>
+                <!-- <div class="kin34">
+                    <img src="media/vite-featurepanel-4-background.Bnx0RZk- (1).jpg" alt="" class="img4">
+                    <img src="media/vite-typed-api.B7gyuuaS.svg" alt="" class="img5">
+                </div> -->
+            </div>
+            <div class="kin31">
+                <div class="kin26">
+                    <h3>Instant Server Start</h3>
+                    <p>On demand source file serving over native ESM, with blazing fast dependency pre-bundling.</p>
+                </div>
+                <div class="kin29">
+                    <img src="media/vite-featurepanel-1-terminal.CQVUoUSU.svg" alt="">
                 </div>
             </div>
         </div>
-        <div class="div32">
-            <div class="div33">
+        <div class="kin21">
+            <div class="kin22">
+                <div class="kin24">
+                    <h3>Rich Features Out of the Box</h3>
+                    <p>TypeScript, JSX, CSS, Workers, WebAssembly... and more just a plugin away.</p>
+                </div>
+                <div class="kin35">
+                    <img src="media/jsx moving.png" alt="" class="img6">
+                </div>
+            </div>
+            <div class="kin23">
+                <div class="kin26">
+                    <h3>Optimized Build</h3>
+                    <p>Advanced tree-shaking, built-in minification, fine-grained chunking control powered by Rolldown.</p>
+                </div>
+                <div class="bee d-flex justify-content-center text-center mt-4">
+                        <img src="./media/vite-featurepanel-4-terminal.BRnxuy_J (2).svg" width="60%" alt="">
+                    </div>
+            </div>
+        </div>
+
+        <div class="kin32">
+            <div class="kin33">
                 <h1>A shared foundation to build upon</h1>
             </div>
         </div>
-        <div class="div28">
-            <div class="div30">
-                <div class="div24">
+        <div class="kin28">
+            <div class="kin30">
+                <div class="kin24">
                     <h3>Fully Typed API</h3>
-                    <p>Designed to be built on top of.</p>
+                    <p>Designed to be built on top of.</p>   
                 </div>
-                <div class="div34">
-                    <img src="Media/media p/vite-typed-api.B7gyuuaS.svg" alt="" class="img4">
+                
+                <div class="bee d-flex justify-content-center text-center mt-4">
+                        <img src="./media/vite-typed-api.B7gyuuaS.svg" width="60%" alt="">
+                    </div>
+                <!-- <div class="kin34">
+                    <img src="media/vite-featurepanel-4-background.Bnx0RZk- (1).jpg" alt="" class="img4">
                     <img src="media/vite-typed-api.B7gyuuaS.svg" alt="" class="img5">
-                </div>
+                </div> -->
             </div>
-            <div class="div31">
-                <div class="div26">
+            <div class="kin31">
+                <div class="kin26">
                     <h3>Flexible Plugin System</h3>
                     <p>Vite plugins extends Rollup's well-designed plugin interface with a few extra Vite-specific options.</p>
                 </div>
-                <div class="div29">
-                    <img src="Media/media p/flexible plugin moving.png" alt="">
-                </div>
+                <div class="kin29">
+                    <img src="media/flexible plugin moving.png" alt="">
                 </div>
             </div>
         </div>
-        <div class="div21">
-            <div class="div22">
-                <div class="div24">
+        <div class="kin21">
+            <div class="kin22">
+                <div class="kin24">
                     <h3>First class SSR Support</h3>
                     <p>It's never been easier to setup custom SSR (Server-Side Rendering), or build your own SSR framework.</p>
                 </div>
-                <div class="div35">
-                    <img src="Media/media p/vite-ssr-support.DvdwoLgL (1).png" alt="" class="img6">
+                <div class="kin35">
+                    <img src="media/client transformer.png" alt="" class="img6">
                 </div>
             </div>
-            <div class="div23">
-                <div class="div26">
+            <div class="kin23">
+                <div class="kin26">
                     <h3>Continuous ecosystem integration</h3>
                     <p>Our CI continuously tests Vite changes against downstream projects, allowing us to improve Vite with stability and confidence.</p>
                 </div>
-                <div class="div36">
-                    <img src="Media/media p/vite-ci.rfkpyz0p.svg" alt="">
+                <div class="kin36">
+                    <img src="media/vite-ci.rfkpyz0p.svg" alt="">
                 </div>
             </div>
         </div>
-        <div class="div32">
-            <div class="div37">
+        <div class="kin32">
+            <div class="kin37">
                 <h1>Powering your favorite frameworks and tools</h1>
             </div>
         </div>
-        <div class="div38">
-            <div class="div39">
-                <img src="Media/media p/vi" alt="" class="img7">
+        <div class="kin38">
+            <div class="kin39">
+                <img src="media/framework1.png" alt="" class="img7">
             </div>
-            <div class="div390">
+            <div class="kin390">
                 <img src="media/vite-frameworks-mobile.DUw9NoVz.png" alt="" class="img7">
             </div>
         </div>
-        <div class="div85">
-            <div class="div40">
-                <div class="div41">
+        <div class="kin85">
+            <div class="kin40">
+                <div class="kin41">
                     <h2>Loved by the community</h2>
                     <div><p>Don't take our word for it - listen to what Vite community members have to say.</p></div>
                 </div>
-                <div class="div42">
-                    <div class="div43">
+                <div class="kin42">
+                    <div class="kin43">
                         <h1>75k+</h1>
                         <div><img src="media/git.svg" alt=""> <p>Github Stars</p></div>
                     </div>
-                    <div class="div44">
+                    <div class="kin44">
                         <h1>40m+</h1>
                         <p>Weekly NPM downloads</p>
                     </div>
                 </div>
             </div>
-            <div class="div45">
-                <div class="div46">
-                    <div class="div47">
+            <div class="kin45">
+                <div class="kin46">
+                    <div class="kin47">
                         <p>I'm loving what Vite enables. We've found building SolidStart that it is less a metaframework but a system of symbiotic Vite plugins. While built with SolidJS in mind, they should scale from our simplest template to opinionated starter. We're building an ecosystem on Vite.</p>
-                        <div class="div48">
-                            <img src="Media/media p/ryan.jpg" alt="">
-                            <div class="div49">
+                        <div class="kin48">
+                            <img src="media/ryan.jpg" alt="">
+                            <div class="kin49">
                                 <p class="p2">Ryan Carniato</p>
                                 <p class="p3">@RyanCarniato</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
+                    <div class="kin47">
                         <p>Vite is basically the united nations of JavaScript at this point. I'll be there as a representative of Sveltelandia</p>
-                        <div class="div48">
-                            <img src="media" alt="">
+                        <div class="kin48">
+                            <img src="media/rich harris.jpeg" alt="">
                             <div class="div49">
                                 <p class="p2">Rich Harris</p>
                                 <p class="p3">@Rich_Harris</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
+                    <div class="kin47">
                         <p>Each and every time I use Vite, I feel a true sense of pure and unbridled joy.</p>
-                        <div class="div48">
-                            <img src="media/voQFcYjY_400x400.jpg" alt="">
-                            <div class="div49">
+                        <div class="kin48">
+                            <img src="media/ryan.jpg" alt="">
+                            <div class="kin49">
                                 <p class="p2">Ryan Carniato</p>
                                 <p class="p3">@RyanCarniato</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="div461">
-                    <div class="div47">
+                <div class="kin461">
+                    <div class="kin47">
                         <p>It's also a great platform to build a framework on since it provides a pluggable dev environment.</p>
                         <br>
                         <p>Community is amazing too.</p>
-                        <div class="div48">
-                            <img src="Media/media p/mark delg.jpg" alt="">
+                        <div class="kin48">
+                            <img src="media/mark delg.jpg" alt="">
                             <div class="div49">
                                 <p class="p2">Mark Dalgleish</p>
                                 <p class="p3">@markdalgleish</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
+                    <div class="kin47">
                         <p>Every time I suspect I've hit the bounds of what Vite can do, I end up being wrong.</p>
-                        <div class="div48">
-                            <img src="Media/media p/jason.jpg" alt="">
+                        <div class="kin48">
+                            <img src="media/jason.jpg" alt="">
                             <div class="div49">
-                                <p class="p2">Jason Miller</p>
-                                <p class="p3">@_developit</p>
+                                <p class="p2">Rich Harris</p>
+                                <p class="p3">@Rich_Harris</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
-                        <p>Vite has been a game changer for the industry.</p>
-                        <div class="div48">
-                            <img src="Media/media p/david gramer.jpg" alt="">
-                            <div class="div49">
-                                <p class="p2">David Cramer</p>
-                                <p class="p3">@zeeg</p>
+                    <div class="kin47">
+                        <p>Vite has been a game changer for the industry..</p>
+                        <div class="kin48">
+                            <img src="media/david gramer.jpg" alt="">
+                            <div class="kin49">
+                                <p class="p2">Ryan Carniato</p>
+                                <p class="p3">@RyanCarniato</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="div462">
-                    <div class="div47">
+
+                <div class="kin461">
+                    <div class="kin47">
                         <p>I am so excited to see so many great frameworks teaming up on top of vite. So many will benefit. ❤️ to the vite team.</p>
-                        <div class="div48">
-                            <img src="Media/media p/dior.jpeg" alt="">
+                        <br>
+                        <p>Community is amazing too.</p>
+                        <div class="kin48">
+                            <img src="media/dion.jpeg" alt="">
                             <div class="div49">
-                                <p class="p2">Dion Almaer</p>
-                                <p class="p3">@dalmaer</p>
+                                <p class="p2">Mark Dalgleish</p>
+                                <p class="p3">@markdalgleish</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
+                    <div class="kin47">
                         <p>Vite is gonna eat the (JavaScript) world.</p>
-                        <div class="div48">
-                            <img src="Media/media p/christoph na.jpg" alt="">
+                        <div class="kin48">
+                            <img src="media/christoph na.jpg" alt="">
                             <div class="div49">
-                                <p class="p2">Christoph Nakazawa</p>
-                                <p class="p3">@cpojer</p>
+                                <p class="p2">Rich Harris</p>
+                                <p class="p3">@Rich_Harris</p>
                             </div>
                         </div>
                     </div>
-                    <div class="div47">
-                        <p>Wow, wow, wow, wow, wow, wow, Vite is..... Vite is.... Wow 🤤🤯🙏</p>
-                        <div class="div48">
-                            <img src="Media/media p/nikolaj.jpg" alt="">
-                            <div class="div49">
-                                <p class="p2">Nikolaj</p>
-                                <p class="p3">@lopugit</p>
+                    <div class="kin47">
+                        <p>Wow, wow, wow, wow, wow, wow, Vite is..... Vite is.... Wow 🤤🤯🙏.</p>
+                        <div class="kin48">
+                            <img src="media/nikolaj.jpg" alt="">
+                            <div class="kin49">
+                                <p class="p2">Ryan Carniato</p>
+                                <p class="p3">@RyanCarniato</p>
                             </div>
                         </div>
                     </div>
                 </div>
+                
             </div>
         </div>
-        <div class="div50">
-            <div class="div51">
-                <div class="div52">
+        <div class="kin50">
+            <div class="kin51">
+                <div class="kin52">
                     <h2>Free &amp; open source</h2>
                     <p>Vite is MIT Licensed and will always be free and open source. This is made possible by our contributors and these companies:</p>
                     <button>Become a Sponsor</button>
                 </div>
-                <div class="div53">
-                    <img src="Media/media p/void brought.png" alt="">
+                <div class="kin53">
+                    <img src="media/void brought.png" alt="">
                 </div>
             </div>
         </div>
-        <div class="div50">
-            <div class="div54"><p>IN PARTNERSHIP WITH</p></div>
+        <div class="kin50">
+            <div class="kin54"><p>IN PARTNERSHIP WITH</p></div>
         </div>
-        <div class="div55">
-            <div class="div56"><img src="Media/media p/bolt.svg" alt="" class="img9"></div>
-            <div class="div57"><img src="Media/media p/labs.svg" alt="" class="img9"></div>
+        <div class="kin55">
+            <div class="kin56"><img src="media/bolt.svg" alt="" class="img9"></div>
+            <div class="kin57"><img src="media/labs.svg" alt="" class="img9"></div>
         </div>
-        <div class="div50">
-            <div class="div54"><p>PLATINUM SPONSORS</p></div>
+        <div class="kin50">
+            <div class="kin54"><p>PLATINUM SPONSORS</p></div>
         </div>
-        <div class="div502">
-            <div class="div58">
-                <div class="div59"><img src="Media/media p/storyblok (1).png" alt="" class="img8"></div>
-                <div class="div60"><img src="Media/media p/coderabbit_.png" alt="" class="img8"></div>
-                <div class="div61"><img src="Media/media p/greptile.png" alt="" class="img8"></div>
+        <div class="kin502">
+            <div class="kin58">
+                <div class="kin59"><img src="media/storyblok.png" alt="" class="img8"></div>
+                <div class="kin60"><img src="media/coderabbit_.png" alt="" class="img8"></div>
+                <div class="kin61"><img src="media/greptile.png" alt="" class="img8"></div>
             </div>
-            <div class="div58">
-                <div class="div59"><img src="Media/media p/railway.svg" alt="" class="img8"></div>
-                <div class="div60"><img src="Media/media p/serpapi.png" alt="" class="img8"></div>
-                <div class="div61"><img src="" alt=""></div>
-            </div>
-        </div>
-        </div>
-        <div class="div50">
-            <div class="div54"><p>GOLD SPONSORS</p></div>
-        </div>
-        <div class="div503">
-            <div class="div62">
-                <div class="div63"><img src="Media/media p/mux.svg" alt=""></div>
-                <div class="div64"><img src="Media/media p/nx.svg" alt=""></div>
-                <div class="div65"><img src="Media/media p/transloadit.png" alt=""></div>
-                <div class="div66"><img src="Media/media p/handsontable.svg" alt=""></div>
-                <div class="div67"><img src="Media/media p/mojam.svg" alt=""></div>
-            </div>
-            <div class="div62">
-                <div class="div68"><img src="Media/media p/convex.svg" alt=""></div>
-                <div class="div69"><img src="Media/media p/tonkotsu.png" alt=""></div>
-                <div class="div70"><img src="Media/media p/catalyst.svg" alt=""></div>
-                <div class="div71"><img src="Media/media p/zephyr_cloud.png" alt=""></div>
-                <div class="div72"><img src="Media/media p/sanity.svg" alt=""></div>
+            <div class="kin58">
+                <div class="kin59"><img src="media/railway.svg" alt="" class="img8"></div>
+                <div class="kin60"><img src="media/serpapi.png" alt="" class="img8"></div>
+                <div class="kin61"><img src="" alt=""></div>
             </div>
         </div>
-        <div class="div504">
-            <div class="div62">
-                <div class="div63"><img src="media/mux.svg" alt=""></div>
-                <div class="div64"><img src="media/nx.svg" alt=""></div>
-                <div class="div65"><img src="media/transloadit.png" alt=""></div>
+        <div class="kin501">
+            <div class="kin58">
+                <div class="kin59"><img src="media/storyblok.png" alt="" class="img8"></div>
+                <div class="kin60"><img src="media/coderabbit_.png" alt="" class="img8"></div>
             </div>
-            <div class="div62">
-                <div class="div66"><img src="media/handsontable.svg" alt=""></div>
-                <div class="div67"><img src="media/mojam.svg" alt=""></div>
-                <div class="div68"><img src="media/convex.svg" alt=""></div>
+            <div class="kin58">
+                <div class="kin61"><img src="media/greptile.png" alt="" class="img8"></div>
+                <div class="kin59"><img src="media/railway.svg" alt="" class="img8"></div>
             </div>
-            <div class="div62">
-                <div class="div69"><img src="media/tonkotsu.png" alt=""></div>
-                <div class="div70"><img src="media/catalyst.svg" alt=""></div>
-                <div class="div71"><img src="media/zephyr_cloud.png" alt=""></div>
-        
-            </div>
-            <div class="min62">
-                <div class="div72"><img src="media/sanity.svg" alt=""></div>
-                <div class="div73"><img src="Media/media p/follower24.svg" alt=""></div>
-                <div class="div74"><img src="Media/media p/carven.png" alt=""></div>
-            </div>
-            
+            <div class="kin581">
+                <div class="kin60"><img src="media/serpapi.png" alt="" class="img8"></div>
+                <div class="kin61"><img src="" alt=""></div>
             </div>
         </div>
-        <div class="div73">
-            <div class="div74">
-                <div class="div75">
-                    <img src="Media/media p/vite-featurepanel-4-background.Bnx0RZk- (1).jpg" alt="">
-                    <div class="div76">
+        <div class="kin50">
+            <div class="kin54"><p>GOLD SPONSORS</p></div>
+        </div>
+        <div class="kin503">
+            <div class="kin62">
+                <div class="kin63"><img src="media/mux.svg" alt=""></div>
+                <div class="kin64"><img src="media/nx.svg" alt=""></div>
+                <div class="kin65"><img src="media/transloadit.png" alt=""></div>
+                <div class="kin66"><img src="media/handsontable.svg" alt=""></div>
+                <div class="kin67"><img src="media/mojam.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin68"><img src="media/convex.svg" alt=""></div>
+                <div class="kin69"><img src="media/tonkotsu.png" alt=""></div>
+                <div class="kin70"><img src="media/catalyst.svg" alt=""></div>
+                <div class="kin71"><img src="media/zephyr_cloud.png" alt=""></div>
+                <div class="kin72"><img src="media/sanity.svg" alt=""></div>
+            </div>
+        </div>
+        <div class="kin504">
+            <div class="kin62">
+                <div class="kin63"><img src="media/mux.svg" alt=""></div>
+                <div class="kin64"><img src="media/nx.svg" alt=""></div>
+                <div class="kin65"><img src="media/transloadit.png" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin66"><img src="media/handsontable.svg" alt=""></div>
+                <div class="kin67"><img src="media/mojam.svg" alt=""></div>
+                <div class="kin68"><img src="media/convex.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin69"><img src="media/tonkotsu.png" alt=""></div>
+                <div class="kin70"><img src="media/catalyst.svg" alt=""></div>
+                <div class="kin71"><img src="media/zephyr_cloud.png" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin72"><img src="media/sanity.svg" alt=""></div>
+            </div>
+        </div>
+        <div class="kin505">
+            <div class="kin62">
+                <div class="kin63"><img src="media/mux.svg" alt=""></div>
+                <div class="kin64"><img src="media/nx.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin65"><img src="media/transloadit.png" alt=""></div>
+                <div class="kin66"><img src="media/handsontable.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin67"><img src="media/mojam.svg" alt=""></div>
+                <div class="kin68"><img src="media/convex.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin69"><img src="media/tonkotsu.png" alt=""></div>
+                <div class="kin70"><img src="media/catalyst.svg" alt=""></div>
+            </div>
+            <div class="kin62">
+                <div class="kin71"><img src="media/zephyr_cloud.png" alt=""></div>
+                <div class="kin72"><img src="media/sanity.svg" alt=""></div>
+            </div>
+        </div>
+        <div class="kin73">
+            <div class="kin74">
+                <div class="kin75">
+                    <img src="media/vite-featurepanel-4-background.Bnx0RZk- (2).jpg" height="600px" alt="">
+                    <div class="kin76">
                         <h2>Start building with Vite</h2>
                         <p>Prepare for a development environment that can finally keep pace with the speed of your mind.</p>
                         <button>Get Started</button>
                     </div>
                 </div>
-                <div class="div77">
-                    <div class="div78">
-                        <div class="div79">
+                <div class="kin77">
+                    <div class="kin78">
+                        <div class="kin79">
                             <p class="p4">VITE</p>
                             <br><br>
                             <p class="p5">Guide</p><br>
                             <p class="p5">Config</p><br>
                             <p class="p5">Plugins</p><br>
                         </div>
-                        <div class="div79">
+                        <div class="kin79">
                             <p class="p4">RESOURCES</p>
                             <br><br>
                             <p class="p5">Team</p><br>
                             <p class="p5">Blog</p><br>
                             <p class="p5">Releases</p><br>
                         </div>
-                        <div class="div79">
+                        <div class="kin79">
                             <p class="p4">VERSIONS</p>
                             <br><br>
                             <p class="p5">Unreleased Docs</p><br>
@@ -474,23 +652,23 @@
                             <p class="p5">Vite 2 Docs</p><br>
                         </div>
                     </div>
-                    <div class="div80">
-                        <div class="min81">
+                    <div class="kin80">
+                        <div class="kin81">
                             <p>SOCIAL</p><br><br>
-                            <div class="min82">
-                                <img src="media/git.svg" alt="">
+                            <div class="kin82">
+                                <img src="media/git.svg"">
                                 <p>GitHub</p>
                             </div><br>
-                            <div class="min82">
+                            <div class="kin82">
                                 <img src="media/download (1).svg" alt="">
                                 <p>Discord</p>
                             </div><br>
-                            <div class="min82">
+                            <div class="kin82">
                                 <img src="media/butter.svg" alt="">
                                 <p>Bluesky</p>
                             </div><br>
-                            <div class="min82">
-                                <img src="media/download (3).svg" alt="">
+                            <div class="kin82">
+                                <img src="media/download x.svg" alt="">
                                 <p>X.com</p>
                             </div>
                         </div>
@@ -498,11 +676,11 @@
                 </div>
             </div>
         </div>
-        <div class="min83">
-            <div class="div84">
-                <p>© 2019 VoidZero Inc. and Vite contributors. (f9b66fb3)</p>
+        <div class="kin83">
+            <div class="kin84">
+                <p>© 2019-present VoidZero Inc. and Vite contributors. (dbc180d5)</p>
             </div>
         </div>
-    </main>    
+    </main>
 </body>
 </html>

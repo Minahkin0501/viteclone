@@ -1,4 +1,3 @@
-
 *{
     padding: 0;
     margin: 0;
@@ -10,13 +9,13 @@ body {
   background-color: #16171d;
   margin: 0% ;
 }
-min{
+main{
   width: 100%;
 }
 header{
   width: 100%;
 }
-.div1 {
+.kin1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -34,7 +33,7 @@ header{
 .img1:hover{
   cursor: pointer;
 }
-.div2{
+.kin2 {
   display: flex;
   align-items: center;
   flex-direction: row;
@@ -44,17 +43,18 @@ header{
   margin-left: 2%;
   gap: 4%;
 }
-.div2>p {
-  color: white;
-}
-.div2>p:hover{
+
+.kin2>p:hover{
   cursor: pointer;
   color: #8a52ff;
+}
+.kin2>p {
+  color: white;
 }
 .p1{
   padding-left: 4%;
 }
-.div3{
+.kin3{
   display: flex;
   align-items: center;
   flex-direction: row;
@@ -82,12 +82,12 @@ header{
 .dropdown-menu {
   display: none;
   position: absolute;
+  min-width: 200px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
   background-color: #1e1e20; 
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 8px;
   padding: 10px;
-  min-width: 200px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
   list-style: none;
 }
 .dropdown:hover .dropdown-menu {
@@ -110,13 +110,13 @@ header{
   justify-content: space-between;
   background-color: #14121a; 
   border: 1px solid #2e2e32;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  margin-right: 3%;
   border-radius: 8px;
   padding: 0 12px;
   width: 200px; 
   height: 40px;
-  cursor: pointer;
-  transition: border-color 0.2s;
-  margin-right: 3%;
   opacity: 0.5;
 }
 .search-bar:hover {
@@ -134,7 +134,7 @@ header{
   display: flex;
   gap: 4px;
 }
-kin {
+kbd {
   background: #1b1b1f;
   border: 1px solid #3c3c43;
   border-radius: 4px;
@@ -201,13 +201,13 @@ kin {
   max-width: 100%;
   font-family: 'Inter', sans-serif;
 }
-.tabs {
+.tabss {
   display: flex;
   background-color: #202127; 
   padding: 0 12px;
   border-bottom: 1px solid #3c3c43;
 }
-.tab {
+.tabs {
   background: transparent;
   border: none;
   color: #999;
@@ -217,10 +217,10 @@ kin {
   cursor: pointer;
   position: relative;
 }
-.tab:hover{
+.tabs:hover{
   color: white;
 }
-.tab.active {
+.tabs.active {
   color: #bd34fe;
 }
 .tab.active::after {
@@ -261,7 +261,7 @@ code {
   margin-right: 8px;
   user-select: none;
 }
-.code-block {
+.minah-kin {
   position: relative;
   padding: 20px;
   background-color: #1b1b1f;
@@ -288,10 +288,10 @@ code {
   opacity: 0;
   transition: opacity 0.2s, color 0.2s;
 }
-.code-block:hover .copy-button {
+.bash_sec:hover .copy-button {
   opacity: 1;
 }
-.code-block:hover .p6 {
+.bash_sec:hover .p6 {
   opacity: 0;
 }
 .copy-button:hover {
@@ -299,7 +299,7 @@ code {
   border-color: #bd34fe;
 }
 
-.div4 {
+.kin4 {
   display: flex;
   flex-direction: row;
   margin: 0 auto; 
@@ -308,30 +308,30 @@ code {
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div5 {
+.kin5 {
   display: flex;
   flex-direction: column; 
   width: 50%;
   border-right: 1px solid #3b3440;
   padding: 1% 3%; 
 }
-.div9 {
+.kin9 {
   padding-right: 5%; 
 }
-.div10{
+.kin10{
   padding-right: 30%;
 }
-.div8 {
+.kin8 {
   width: 50%;
   display: flex;
   justify-content: center; 
   align-items: center;
 }
-.div8 img {
+.kin8 img {
   width: 85%; 
   margin: 0;   
 }
-.div6{
+.kin6{
   color: #827a89;
   display: flex;
   flex-direction: row; 
@@ -340,24 +340,25 @@ code {
   padding-top: 8%;
   font-size: 13px;
 }
-.div6>img {
+.kin6>img {
   width: 15%;
 }
-.div7{
+.kin7{
   padding-bottom: 40%;
 }
-.div10>h1{
+.kin10>h1{
   color: white;
-  font-size: 52px;
+  font-size: 60px;
   padding-bottom: 5%;
-  font-weight: 500;
+  font-weight: 600;
+  font-family: inter, sans-serif;
 }
-.div10>p {
+.kin10>p {
   color: rgb(186, 185, 189);
   font-size: 18px;
   padding-bottom: 13%;
 }
-.div7{
+.kin7{
   display: flex;
   flex-direction: row;
   gap: 7%;
@@ -392,7 +393,7 @@ code {
   color: black;
   background-color: white;
 }
-.div11{
+.kin11{
   color: white;
   margin: 0 auto; 
   width: 94.2%;
@@ -400,11 +401,11 @@ code {
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div11 p{
+.kin11 p{
   padding: 2.5%;
   font-size: 20px;
 }
-.div12{
+.kin12{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -413,12 +414,12 @@ code {
   display: flex;
   flex-direction: row;
 }
-.div12 div{
+.kin12 div{
   border-right: 1px solid #3b3440;
   padding: 2%;
 }
 
-.div112{
+.kin112{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -426,146 +427,149 @@ code {
   border-bottom: 1px solid #3b3440;
   display: none;
 }
-.div119{
+.kin119{
   width: 200%;
   display: flex;
   flex-direction: row;
 }
-.div119 div{
+.kin119 div{
   border-right: 1px solid #3b3440;
   padding: 1%;
 }
 
-.div13 img{
-  width: 55%;
-  filter: brightness(0) invert(70%);
-}
-.div13{
+.kin13{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 16.6%;
 }
-.div14 img{
+
+.kin13 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div14{
+
+.kin14{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 16.6%;
 }
-.div15 img{
+
+.kin14 img{
+  width: 55%;
+  filter: brightness(0) invert(70%);
+}
+
+.kin15{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 16.6%;
+}
+.kin15 img{
   width: 35%;
   filter: brightness(0) invert(70%);
 }
-.div15{
+.kin16{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 16.6%;
 }
-.div16 img{
+.kin16 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div16{
+.kin17{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 16.6%;
 }
-.div17 img{
+.kin17 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div17{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 16.6%;
-}
-.div18{
+.kin18{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 17%;
 }
-.div18 img{
+.kin18 img{
   width: 25%;
   filter: brightness(0) invert(70%);
 }
-
-.div113 img{
+.kin113 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div113{
+.kin113{
   justify-content: center;
   align-items: center;
   display: none;
   width: 16.6%;
 }
-.div114 img{
+.kin114 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div114{
+.kin114{
   justify-content: center;
   align-items: center;
   display: none;
   width: 16.6%;
 }
-.div115 img{
+.kin115 img{
   width: 35%;
   filter: brightness(0) invert(70%);
 }
-.div115{
+.kin115{
   justify-content: center;
   align-items: center;
   display: none;
   width: 16.6%;
 }
-.div116 img{
+.kin116 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div116{
+.kin116{
   justify-content: center;
   align-items: center;
   display: none;
   width: 16.6%;
 }
-.div117 img{
+.kin117 img{
   width: 55%;
   filter: brightness(0) invert(70%);
 }
-.div117{
+.kin117{
   justify-content: center;
   align-items: center;
   display: none;
   width: 16.6%;
 }
-.div118{
+.kin118{
   justify-content: center;
   align-items: center;
   display: none;
   width: 17%;
 }
-.div118 img{
+.kin118 img{
   width: 25%;
   filter: brightness(0) invert(70%);
 }
 
-.div19{
+.kin19{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div20{
+.kin20{
   width: 100%;
   padding: 8% 30%;
   display: flex;
@@ -574,17 +578,16 @@ code {
   flex-direction: column;
   text-align: center;
 }
-.div20>h1{
+.kin20>h1{
   color: white;
   font-size: 43px;
   padding-bottom: 2%;
 }
-.div20>p{
+.kin20>p{
   color: rgb(186, 185, 189);
   font-size: 20px;
 }
-
-.div21{
+.kin21{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -593,72 +596,68 @@ code {
   display: flex;
   flex-direction: row;
 }
-.div22{
+.kin22{
   width: 50%;
   border-right: 1px solid #3b3440;
 }
-.div24{
+.kin24{
   padding-right: 18%;
 }
-.div24 h3{
+.kin24 h3{
   color: white;
   padding-top: 5%;
   padding-left: 5%;
   padding-bottom: 3%;
   font-size: 25px;
 }
-.div24 p{
+.kin24 p{
   color: #7d7584;
   padding-left: 5%;
   font-size: 18px;
 }
-.div25{
+.kin25{
   padding-top: 13%;
   width: 100%;
   position: relative;
 }
 .img4{
-  height: 100%;
+  height: 47vh;
   width: 100%;
   position: absolute;
 }
 .img5{
-  width: 70%; 
+  width: 70%;
+  left: 15%;
+  top: 170%;
   position: absolute;
 }
-
-.img5.5{
-  width: 10px;
-  height: 10px;
-}
-.div23{
+.kin23{
   width: 50%;
 }
-.div26{
+.kin26{
   padding-right: 20%;
 }
-.div26 h3{
+.kin26 h3{
   color: white;
   padding-top: 5%;
   padding-left: 5%;
   padding-bottom: 3%;
   font-size: 25px;
 }
-.div26 p{
+.kin26 p{
   color: #7d7584;
   padding-left: 5%;
   font-size: 18px;
 }
-.div27{
+.kin27{
   padding-top: 13%;
   padding-left: 20%;
   width: 100%;
 }
-.div27 img{
+.kin27 img{
   width: 100%;
 }
-
-.div28{
+.kin28{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -667,28 +666,28 @@ code {
   display: flex;
   flex-direction: row-reverse;
 }
-.div30{
+.kin30{
   width: 50%;
 }
-.div31{
+.kin31{
   width: 50%;
   border-right: 1px solid #3b3440;
 }
-.div29{
+.kin29{
   padding-top: 9%;
   width: 100%;
 }
-.div29 img{
+.kin29 img{
   width: 100%;
 }
-.div32{
+.kin32{
   margin: 0 auto; 
-  width: 50%;
+  width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div85{
+.kin85{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -698,7 +697,7 @@ code {
   position: relative;
   overflow: hidden;
 }
-.div85::after {
+.kin85::after {
   content: "";
   position: absolute;
   bottom: 0;
@@ -708,7 +707,7 @@ code {
   background: linear-gradient(to top, #16171d, transparent);
   pointer-events: none;
 }
-.div33{
+.kin33{
   width: 100%;
   padding: 5% 34%;
   display: flex;
@@ -717,18 +716,18 @@ code {
   flex-direction: column;
   text-align: center;
 }
-.div33>h1{
+.kin33>h1{
   color: white;
   font-size: 45px;
   font-weight: 400;
   padding-bottom: 2%;
 }
-.div34{
+.kin34{
   padding-top: 11%;
   width: 100%;
   position: relative;
 }
-.div35{
+.kin35{
   padding-top: 13%;
   width: 100%;
   padding-left: 5%;
@@ -736,16 +735,15 @@ code {
 .img6{
   width: 90%;
 }
-.div36{
+.kin36{
   padding-top: 14%;
   padding-left: 18%;
   width: 100%;
 }
-.div36 img{
+.kin36 img{
   width: 80%;
 }
-
-.div37{
+.kin37{
   width: 100%;
   padding: 7.5% 34%;
   display: flex;
@@ -754,14 +752,14 @@ code {
   flex-direction: column;
   text-align: center;
 }
-.div37>h1{
+.kin37>h1{
   color: white;
   font-size: 42px;
   font-weight: 500;
   padding-bottom: 2%;
 }
 
-.div38{
+.kin38{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -769,11 +767,11 @@ code {
   border-bottom: 1px solid #3b3440;
 }
 
-.div39{
+.kin39{
   width: 100%;
   padding: 5%;
 }
-.div390{
+.kin390{
   display: none;
   width: 100%;
   padding: 5%;
@@ -783,7 +781,7 @@ code {
   width: 100%;
 }
 
-.div40{
+.kin40{
   padding-top: 8%;
   width: 100%;
   padding: 3%;
@@ -791,8 +789,9 @@ code {
   flex-direction: row;
   justify-content: space-between;
 }
-.div41{
+.kin41{
   width: 40%;
+  color: white;
 }
 .div41 h2{
   color: white;
@@ -807,7 +806,7 @@ code {
   color: #b1b1b4;
   font-size: 18px;
 }
-.div42{
+.kin42{
   width: 40%;
   display: flex;
   flex-direction: row;
@@ -818,48 +817,47 @@ code {
   font-size: 50px;
   font-weight: 450;
 }
-.div43{
+.kin43{
   width: 70%;
 }
-.div43 div{
+.kin43 div{
   width: 50%;
   display: flex;
   flex-direction: row;
   gap: 10px;
   text-align:end ;
 }
-.div43 img{
+.kin43 img{
   width: 20%;
 }
-.div43 p{
+.kin43 p{
   font-size: 18px;
   color: #77707e;
 }
-.div44{
+.kin44{
   width: 50%;
 }
-.div44 p{
+.kin44 p{
   font-size: 18px;
   color: #77707e;
 }
-
-.div45{
+.kin45{
   width: 100%;
   padding: 3%;
   display: flex;
   flex-direction: row;
   gap: 20px;
 }
-.div46{
+.kin46{
   width: 33%;
 }
-.div461{
+.kin461{
   width: 33%;
 }
-.div462{
+.kin462{
   width: 33%;
 }
-.div47{
+.kin47{
   margin-top: 5%;
   padding-top: 5%;
   padding: 7%;
@@ -867,21 +865,21 @@ code {
   border-radius: 10px;
   background-color: #14121a;
 }
-.div47:hover{
+.kin47:hover{
   border: 2px solid #bd34fe;
 }
-.div47>p{
+.kin47>p{
   color: #b5b3b7;
   font-size: 15px;
   font-weight: 450;
 }
-.div48{
+.kin48{
   padding-top: 5%;
   display: flex;
   flex-direction: row;
   gap: 20px;
 }
-.div48 img{
+.kin48 img{
   width: 13%;
   border-radius: 5px;
 }
@@ -900,21 +898,21 @@ code {
   color: #ffffff;
 }
 
-.div50{
+.kin50{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div502{
+.kin502{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div501{
+.kin501{
   display: none;
   margin: 0 auto; 
   width: 94.2%;
@@ -922,14 +920,14 @@ code {
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div503{
+.kin503{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div504{
+.kin504{
   display: none;
   margin: 0 auto; 
   width: 94.2%;
@@ -937,7 +935,7 @@ code {
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div505{
+.kin505{
   display: none;
   margin: 0 auto; 
   width: 94.2%;
@@ -945,28 +943,28 @@ code {
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div51{
+.kin51{
   width: 100%;
   padding: 8%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
 }
-.div52{
+.kin52{
   width: 31%;
 }
-.div52 h2{
+.kin52 h2{
   color: white;
   font-size: 42px;
   font-weight: 400;
   padding-bottom: 3%;
 }
-.div52 p{
+.kin52 p{
   color: #b9b8bb;
   font-size: 19px;
   padding-bottom: 10%;
 }
-.div52 button{
+.kin52 button{
   color: white;
   background-color: #16171d;
   border: 1px solid #3b3440;
@@ -976,27 +974,27 @@ code {
   scale: 1;
   cursor: pointer;
 }
-.div52 button:hover{
+.kin52 button:hover{
   scale: 1.2;
   color: black;
   background-color: white;
 }
-.div53{
+.kin53{
   width: 30%;
 }
-.div53 img{
+.kin53 img{
   width: 100%;
 }
-.div54{
+.kin54{
   margin-left: 1%;
   padding: 1.5%;
   color: #b9b8bb;
 }
-.div54 p{
+.kin54 p{
   font-size: 12px;
   font-family: 'Inter', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
-.div55{
+.kin55{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
@@ -1005,15 +1003,15 @@ code {
   display: flex;
   flex-direction: row;
 }
-.div55 div{
+.kin55 div{
   width: 50%;
   padding: 3%;
 }
-.div56{
+.kin56{
   border-right: 1px solid #3b3440;
   cursor: pointer;
 }
-.div56 img{
+.kin56 img{
   margin-top: 3%;
   margin-bottom: 3%;
   margin-left: 37%;
@@ -1021,13 +1019,13 @@ code {
   filter: brightness(0) invert(70%);
   opacity: 0.6;
 }
-.div56:hover .img9{
+.kin56:hover .img9{
   opacity: 1;
 }
-.div57{
+.kin57{
   cursor: pointer;
 }
-.div57 img{
+.kin57 img{
   margin-top: 3%;
   margin-bottom: 3%;
   margin-left: 33%;
@@ -1035,214 +1033,224 @@ code {
   filter: brightness(0) invert(70%);
   opacity: 0.6;
 }
-.div57:hover .img9{
+.kin57:hover .img9{
   opacity: 1;
 }
-.div58{
+.kin58{
   display: flex;
   flex-direction: row;
   width: 100%;
   border-bottom: 1px solid #3b3440;
 }
-.div58 img{
+.kin58 img{
   filter: brightness(0) invert(70%);
   opacity: 0.6;
 }
-.div581{
+.kin581{
   display: flex;
   flex-direction: row;
   width: 100%;
 }
-.div581 img{
+.kin581 img{
   filter: brightness(0) invert(70%);
   opacity: 0.6;
 }
-.div59:hover .img8{
+.kin59:hover .img8{
   opacity: 1;
 }
-.div60:hover .img8{
+.kin60:hover .img8{
   opacity: 1;
 }
-.div61:hover .img8{
+.kin61:hover .img8{
   opacity: 1;
 }
-.div59{
+.kin59{
   width: 33%;
   border-right: 1px solid #3b3440;
   padding: 3%;
   cursor: pointer;
 }
-.div59 img{
+.kin59 img{
   width: 60%;
   margin-left: 18%;
 }
-.div60{
+.kin60{
   width: 33%;
   border-right: 1px solid #3b3440;
   padding: 3%;
   cursor: pointer;
 }
-.div60 img{
+.kin60 img{
   margin-left: 10%;
   width: 60%;
 }
-.div61{
+.kin61{
   width: 34%;
   padding: 3%;
   cursor: pointer;
 }
-.div61 img{
+.kin61 img{
   margin-left: 23%;
   width: 45%;
   cursor: pointer;
 }
 
-.div62{
+.kin62{
   display: flex;
   flex-direction: row;
   width: 100%;
   border-bottom: 1px solid #3b3440;
 }
-.div62 img{
+.kin62 img{
   filter: brightness(0) invert(70%);
 }
-.div63{
+.kin63{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div63 img{
+.kin63 img{
   margin-top: 5%;
   margin-left: 15%;
   width: 70%;
 }
-.div64{
+.kin64{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div64 img{
+.kin64 img{
   margin-top: 5%;
   margin-left: 25%;
   width: 40%;
 }
-.div65{
+.kin65{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div65 img{
+.kin65 img{
   margin-top: 5%;
   margin-left: 15%;
   width: 70%;
 }
-.div66{
+.kin66{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div66 img{
+.kin66 img{
   margin-top: 15%;
   margin-left: 15%;
   width: 70%;
 }
-.div67{
+.kin67{
   width: 20%;
   padding: 3%;
 }
-.div67 img{
+.kin67 img{
   margin-top: 8%;
   margin-left: 25%;
   width: 55%;
 }
 
-.div68{
+.kin68{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div68 img{
+.kin68 img{
   margin-top: 5%;
   margin-left: 15%;
   width: 70%;
 }
-.div69{
+.kin69{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div69 img{
+.kin69 img{
   margin-top: 5%;
   margin-left: 15%;
   width: 70%;
 }
-.div70{
+.kin70{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div70 img{
+.kin70 img{
   margin-top: 5%;
   margin-left: 16%;
   width: 70%;
 }
-.div71{
+.kin71{
   width: 20%;
   padding: 3%;
   border-right: 1px solid #3b3440;
 }
-.div71 img{
+.kin71 img{
   margin-top: 10%;
   margin-left: 15%;
   width: 70%;
 }
-.div72{
+.kin72{
   width: 20%;
   padding: 3%;
 }
-.div72 img{
+.kin72 img{
   margin-top: 8%;
   margin-left: 30%;
   width: 45%;
 }
 
-.div73{
+.kin73{
   padding-top: 10%;
   margin: 0 auto; 
-  width: 94.2%;
+  width: 100%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
   border-bottom: 1px solid #3b3440;
 }
-.div74{
+.kin74{
   width: 100%;
 }
-.div75{
+.kin75{
   position: relative;
+
 }
-.div74 img{
+.kin74 img{
   width: 100%;
 }
 
-.div76{
+.bee{
+  /* border: 2px red solid; */
+  background-image: url(./media/vite-featurepanel-4-background.Bnx0RZk-\ \(1\).jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 40dvh;
+  margin-top: 200px;
+}
+.kin76{
   width: 35%;
   position: absolute;
   top: 25%;
   left: 33%;
   text-align: center;
 }
-.div76 h2{
+.kin76 h2{
   color: white;
   font-size: 49px;
   font-weight: 400;
   padding-bottom: 3%;
 }
-.div76 p{
+.kin76 p{
   color: white;
   font-size: 21px;
   padding-bottom: 10%;
 }
-.div76 button{
+.kin76 button{
   color: black;
   background-color:white;
   border: transparent;
@@ -1252,13 +1260,12 @@ code {
   scale: 1;
   cursor: pointer;
 }
-.div76 button:hover{
+.kin76 button:hover{
   scale: 1.2;
   color: black;
   background-color: white;
 }
-
-.div77{
+.kin77{
   margin-left: 3%;
   padding: 4%;
   display: flex;
@@ -1266,7 +1273,7 @@ code {
   width: 100%;
   justify-content: space-between;
 }
-.div78{
+.kin78{
   display: flex;
   flex-direction: row;
   width: 35%;
@@ -1278,35 +1285,35 @@ code {
 .p5{
   color: white;
 }
-.div80{
+.kin80{
   width: 13%;
 }
-.div81{
+.kin81{
   width: 100%;
 }
-.div81>p{
+.kin81>p{
   color: rgb(111, 104, 117);
 }
-.div82{
+.kin82{
   width: 100%;
   display: flex;
   flex-direction: row;
   color: white;
   gap: 12px;
 }
-.div82 img{
+.kin82 img{
   width: 15%;
 }
-.div82 p{
+.kin82 p{
   margin-top: 4%;
 }
-.div83{
+.kin83{
   margin: 0 auto; 
   width: 94.2%;
   border-left: 1px solid #3b3440;
   border-right: 1px solid #3b3440;
 }
-.div84{
+.kin84{
   font-size: 15px;
   color: #77707e;
   padding-left: 7%;
@@ -1328,10 +1335,10 @@ code {
   color: #5c298e !important;
   border-radius: 5px;
 }
-.div301{
+.kin301{
   display: none;
 }
-.div301 div{
+.kin301 div{
   display: flex;
   flex-direction: row-reverse;
   gap: 20px;
@@ -1387,7 +1394,7 @@ code {
 .drawer-content{
   width: 100%;
 }
-.yoo{
+.titi{
   padding: 0 2%;
   display: flex;
   flex-direction: column;
@@ -1421,7 +1428,6 @@ code {
 .drawer-close-btn:hover .close-icon-img {
     opacity: 0.7; 
 }
-
 .drawer-close-btn {
   background: none;
     border: none;
@@ -1431,13 +1437,11 @@ code {
     justify-content: center;
     padding: 5px;
 }
-
 .drawer-body {
   flex: 1;
   padding: 20px 24px;
   overflow-y: auto;
 }
-
 .drawer-nav-item {
   display: flex;
   justify-content: space-between;
@@ -1449,26 +1453,20 @@ code {
   text-decoration: none;
   border-bottom: 1px solid #2e2e32;
 }
-
 .drawer-footer {
   margin-top: auto;
   padding: 30px 24px 60px;
   border-top: 1px solid #2e2e32;
 }
-
 .drawer-socials {
   display: flex;
   justify-content: center;
   gap: 30px;
   opacity: 0.6;
 }
-
 .drawer-socials img {
   width: 24px;
 }
-
-
-/* Responsiveness */
 @media (min-width: 1024px) and (max-width: 1279px) {
   .navbar1 ul{
     display: none;
@@ -1482,7 +1480,7 @@ code {
   .img10{
     display: block;
   }
-  .div3{
+  .kin3{
     width: 23%;
   }
   .dropdown:hover .img10 {
@@ -1491,23 +1489,23 @@ code {
   .img4{
     height: 37vh;
   }
-  .div85{
+  .kin85{
     height: 97vh;
   }
 }
 @media (max-width: 1152px) {
-  .div10{
+  .kin10{
     padding-right: 15%;
   }
-  .div12{
+  .kin12{
     display: none;
     overflow: hidden;
   }
-  .div112{
+  .kin112{
     display: block;
     overflow: hidden;
   }
-  .div119{
+  .kin119{
     animation: scrollLogos 20s linear infinite;
   }
   @keyframes scrollLogos {
@@ -1518,43 +1516,43 @@ code {
       transform: translateX(-50%);
     }
   }
-  .div113{
+  .kin113{
     display: flex;
   }
-  .div114{
+  .kin114{
     display: flex;
   }
-  .div115{
+  .kin115{
     display: flex;
   }
-  .div116{
+  .kin116{
     display: flex;
   }
-  .div117{
+  .kin117{
     display: flex;
   }
-  .div118{
+  .kin118{
     display: flex;
   }
-  .div20{
+  .kin20{
     padding: 8% 20%;
   }
-  .div33{
+  .kin33{
     padding: 5% 28%;
   }
-  .div37{
+  .kin37{
     padding: 7.5% 24%;
   }
   .img4{
     height: 30vh;
   }
-  .div76{
+  .kin76{
     top: 17%;
   }
 }
 
 @media (max-width: 1023px) {
-  .div2 p{
+  .sec2 p{
     display: none;
   }
   .navbar{
@@ -1566,113 +1564,114 @@ code {
   .navbar1{
     display: none;
   }
-  .div3>img{
+  .sec3>img{
     display: none;
   }
-  .div21{
+  .kin21{
     flex-direction: column;
   }
-  .div22{
-    width: 100%;
+  .kin22{
     border-bottom: 1px solid #3b3440;
     height: 97vh;
+    width: 100%;
   }
-  .div25{
+  .kin25{
     padding-top: 10%;
-  }
-  .img4{
-    height: 60vh;
   }
   .img5{
     top: 130%;
     left: 22%;
     width: 60%;
   }
-  .div23{
+  .img4{
+    height: 60vh;
+  }
+  
+  .kin23{
     width: 100%;
   }
-  .div24{
+  .kin24{
     padding-right: 55%;
   }
-  .div26{
+  .kin26{
     padding-right: 55%;
   }
-  .div28{
+  .kin28{
     flex-direction: column-reverse;
   }
-  .div30{
+  .kin30{
     width: 100%;
     height: 97vh;
   }
-  .div31{
+  .kin31{
     width: 100%;
     border-bottom: 1px solid #3b3440;
   }
-  .div462{
+  .kin462{
     display: none;
   }
-  .div46{
+  .kin46{
     width: 50%;
   }
-  .div461{
+  .kin461{
     width: 50%;
   }
-  .div85{
+  .kin85{
     height: 130vh;
   }
-  .div43 div{
+  .kin43 div{
     gap: 10px;
     text-align:start;
   }
-  .div502{
+  .kin502{
     display: none;
   }
-  .div52{
+  .kin52{
     width: 40%;
   }
-  .div53{
+  .kin53{
     width: 40%;
   }
-  .div55 div{
+  .kin55 div{
     padding: 4%;
   }
-  .div56 img{
+  .kin56 img{
     opacity: 1;
     width: 30%;
   }
-  .div57 img{
+  .kin57 img{
     opacity: 1;
     width: 50%;
   }
-  .div58 img{
+  .kin58 img{
     opacity: 1;
   }
-  .div59{
+  .kin59{
     width: 50%;
   }
-  .div60{
+  .kin60{
     width: 50%;
   }
-  .div61{
+  .kin61{
     width: 50%;
     border-right: 1px solid #3b3440;
   }
-  .div501{
+  .kin501{
     display: block;
   }
-  .div59 img{
+  .kin59 img{
     width: 50%;
     margin-left: 25%;
   }
-  .div59{
+  .kin59{
     padding: 6%;
   }
-  .div60 img{ 
+  .kin60 img{ 
     margin-left: 25%;
     width: 50%;
     margin-top: 5%;
   }
-  .div61 img{
+  .kin61 img{
     margin-top: 5%;
     margin-left: 23%;
     width: 45%;
@@ -1680,121 +1679,117 @@ code {
   .div503{
     display: none;
   }
-  .div63{
+  .kin63{
     width: 33%;
   }
-  .div63 img{
+  .kin63 img{
     margin-top: 0%;
     margin-left: 30%;
     width: 40%;
   }
-  .div64{
+  .kin64{
     width: 33%;
   }
-  .div64 img{
+  .kin64 img{
     margin-top: 0%;
     margin-left: 40%;
     width: 20%;
   }
-  .div65{
+  .kin65{
     width: 34%;
     border-right: none;
   }
-  .div65 img{
+  .kin65 img{
     margin-top: 0%;
     margin-left: 30%;
     width: 35%;
   }
-  .div66{
+  .kin66{
     width: 33%;
   }
-  .div66 img{
-
-  }
-  .div67{
+  .kin66 img{
+ }
+  .kin67{
     width: 33%;
     border-right: 1px solid #3b3440;
   }
-  .div67 img{
+  .kin67 img{
 
   }
-  .div68{
+  .kin68{
     width: 34%;
     border-right: none;
   }
-  .div68 img{
+  .kin68 img{
     margin-top: 5%;
     margin-left: 15%;
     width: 50%;
   }
-  .div69{
+  .kin69{
     width: 33%;
   }
-  .div69 img{
+  .kin69 img{
 
   }
-  .div70{
+  .kin70{
     width: 33%;
   }
-  .div70 img{
+  .kin70 img{
 
   }
-  .div71{
+  .kin71{
     width: 34%;
     border-right: none;
   }
-  .div71 img{
+  .kin71 img{
 
   }
-  .div72{
+  .kin72{
     width: 33%;
     border-right: 1px solid #3b3440;
   }
-  .div72 img{
-
+  .kin72 img{
   }
-  .div75{
+  .kin75{
     height: 60vh;
   }
-  .div75 img{
+  .kin75 img{
     height: 60vh;
   }
-  .div78{
+  .kin78{
     display: flex;
     flex-direction: row;
     width: 45%;
     justify-content: space-between;
   }
-  .div80{
+  .kin80{
     width: 18%;
   }
-  .div301{
+  .kin301{
     display: block;
   }
 }
 @media (max-width: 1023px) {
-    .div2 p, .navbar, .search-bar, .navbar1, .div3 > img {
+    .sec2 p, .navbar, .search-bar, .navbar1, .sec3 > img {
         display: none !important;
     }
-    .div301 {
+    .kin301 {
         display: block;
         width: 100%;
         padding-left: 0; 
     }
-
-    .div301 div {
+    .kin301 div {
         display: flex;
         flex-direction: row; 
         justify-content: flex-end; 
         gap: 20px;
         padding-right: 20px;
     }
-    .div10 > h1 {
+    .kin10 > h1 {
         font-size: 36px;
         padding-right: 0;
     }
-    
-    .div10 {
+    .kin10 {
         padding-right: 5%; 
     }
 }
@@ -1802,118 +1797,83 @@ code {
   .div504{
     display: block;
   }
-  .div503{
+  .kin503{
     display: none;
   }
-  .div63{
+  .kin63{
     width: 33%;
   }
-  .div63 img{
+  .kin63 img{
     margin-top: 0%;
     margin-left: 30%;
     width: 40%;
   }
-  .div64{
+  .kin64{
     width: 33%;
   }
-  .div64 img{
+  .kin64 img{
     margin-top: 0%;
     margin-left: 40%;
     width: 20%;
   }
-  .div65{
+  .kin65{
     width: 34%;
     border-right: none;
   }
-  .div65 img{
+  .kin65 img{
     margin-top: 0%;
     margin-left: 30%;
     width: 35%;
   }
-  .div66{
+  .kin66{
     width: 33%;
   }
-  .div66 img{
+  .kin66 img{
+  }
 
-  }
-.div25{
-    padding-top: 10%;
-  }
-  .img4{
-    height: 67vh;
-  }
-  .img5{
-    top: 230%;
-    left: 22%;
-    width: 60%;
-  }
-  .div33{
-    padding: 10% 20%;
-  }
-  .div37{
-    padding: 10% ;
-  }
-  .div41{
-    width: 25%;
-  }
-  .div42{
-    padding-top: 10%;
-    padding-right: 20%;
-    width: 60%;
-  }
-  .div78{
-    width: 65%;
-  }
-  .div76{
-    text-align: center;
-  }
-  .div80{
-    width: 20%;
-  }
-}
-  .div67{
+  .kin67{
     width: 33%;
     border-right: 1px solid #3b3440;
   }
-  .div67 img{
+  .kin67 img{
 
   }
-  .div68{
+  .kin68{
     width: 34%;
     border-right: none;
   }
-  .div68 img{
+  .kin68 img{
     margin-top: 5%;
     margin-left: 15%;
     width: 50%;
   }
-  .div69{
+  .kin69{
     width: 33%;
   }
-  .div69 img{
-
+  .kin69 img{
   }
-  .div70{
+
+  .kin70{
     width: 33%;
   }
-  .div70 img{
+  .kin70 img{
 
   }
-  .div71{
+  .kin71{
     width: 34%;
     border-right: none;
   }
-  .div71 img{
+  .kin71 img{
 
   }
-  .div72{
+  .kin72{
     width: 33%;
     border-right: 1px solid #3b3440;
   }
-  .div72 img{
-
+  .kin72 img{
   }
-  .div25{
+
+  .kin25{
     padding-top: 10%;
   }
   .img4{
@@ -1924,99 +1884,132 @@ code {
     left: 22%;
     width: 60%;
   }
-  .div75{
+  .kin75{
     height: 60vh;
   }
-  .div75 img{
+  .kin75 img{
     height: 60vh;
   }
 }
 @media (max-width:768px) {
-  .div6{
+  .sec6{
     padding: 0;
   }
-  .div6 h1{
+  .kin6 h1{
     font-size: 95px ;
     font-weight: 700;
   }
-  .div7{
-    pa
+  .kin7{
+    padding: 0;
   }
-  .div7 button{
+  .kin7 button{
     height: 10vh;
     width: 35%;
   }
-  .div119{
+  .kin119{
     width: 400%;
   }
-  .div20{
+  .kin20{
     padding: 12% 5%;
   }
-  .div75{
+  .kin75{
     height: 80vh;
   }
-  .div75 img{
+  .kin75 img{
     height: 80vh;
   }
-  
-
+  .kin25{
+    padding-top: 10%;
+  }
+  .img4{
+    height: 67vh;
+  }
+  .img5{
+    top: 230%;
+    left: 22%;
+    width: 60%;
+  }
+  .kin33{
+    padding: 10% 20%;
+  }
+  .kin37{
+    padding: 10% ;
+  }
+  .kin41{
+    width: 25%;
+  }
+  .kin42{
+    padding-top: 10%;
+    padding-right: 20%;
+    width: 60%;
+  }
+  .kin78{
+    width: 65%;
+  }
+  .kin76{
+    text-align: center;
+  }
+  .kin80{
+    width: 20%;
+  }
+}
 @media (max-width:426px) {
-  .div4{
+  .kin4{
     display: flex;
     flex-direction: column;
   }
-  .div4>div{
+  .kin4>div{
     width: 100%;
   }
-  .div5{
+  .kin5{
     padding: 10%;
     text-align: center;
   }
-  .div6{
+  .kin6{
     display: flex;
     justify-content: center;
     align-items: center;
     padding-bottom: 5%;
   }
-  .div7{
+  .kin7{
     display: flex;
     justify-content: center;
     align-items: center;
   }
-  .div7 button{
+  .kin7 button{
     height: 8vh;
     width: 45%;
   }
-  .div11{
+  .kin11{
     padding: 3% 20%;
     text-align: center;
   }
-  .div119{
+  .kin119{
     width: 600%;
   }
-  .div20{
+  .kin20{
     padding: 15% 5%;
   }
-  .div20 h1{
+  .kin20 h1{
     font-size: 30px;
     font-weight: 400;
   }
-  .div20 p{
+  .kin20 p{
     font-size: 16px;
   }
-  .div24{
+  .kin24{
     padding: 0;
     margin-right: 25%;
   }
-  .div24 h3{
+  .kin24 h3{
     font-size: 20px;
     font-weight: 400;
   }
-  .div24 p{
+  .kin24 p{
     font-size: 16px;
     font-weight: 400;
   }
-  .div25{
+  .kin25{
     padding-top: 4%;
   }
   .img4{
@@ -2027,104 +2020,189 @@ code {
     left: 22%;
     width: 60%;
   }
-  .div22{
+  .kin22{
     height: 50vh;
   }
-  .div26{
+  .kin26{
     padding: 0;
     margin-right: 25%;
   }
-  .div26 h3{
+  .kin26 h3{
     font-size: 20px;
     font-weight: 400;
   }
-  .div26 p{
+  .kin26 p{
     font-size: 16px;
     font-weight: 400;
   }
-  .div30{
+  .kin30{
     height: 50vh;
   }
-  .div33{
+  .kin33{
     padding: 10% 15%;
   }
-  .div33 h1{
+  .kin33 h1{
     font-size: 30px;
   }
-  .div39{
+  .kin39{
     display: none;
   }
-  .div390{
+  .kin390{
     display: block;
-  }.div40{
+  }.kin40{
     flex-direction: column;
   }
-  .div40 div{
+  .kin40 div{
     width: 100%;
   }
-  .div41{
+  .kin41{
     text-align: center;
     padding-top: 10%;
   }
-  .div41 h2{
+  .kin41 h2{
     font-size: 25px;
   }
-.div504{
-    display: none;
+  .kin41 p{
+    font-size: 16px;
+    padding-left: 10%;
+    padding-right: 10%;
   }
-  .div505{
-    display: block;
+  .kin42 div{
+    width: 40%;
   }
-  .div63{
-    width: 50%;
+  .kin42{
+    text-align: center;
+    padding: 5%;
+    justify-content: space-between;
   }
-  .div64{
-    width: 50%;
-    border-right: none;
+  .kin42 h1{
+    font-size: 30px;
   }
-  .div65{
-    width: 50%;
-    border-right: 1px solid #3b3440;
+  .kin44{
+    width: 45%;
   }
-  .div66{
-    width: 50%;
-    border-right: none;
-  }
-  .div67{
-    width: 50%;
-  }
-  .div68{
-    width: 50%;
-    border-right: none;
-  }
-  .div69{
-    width: 50%;
-  }
-  .div70{
-    width: 50%;
-    border-right: none;
-  }
-  .div71{
-    width: 50%;
-    border-right: 1px solid #3b3440;
-  }
-  .div72{
-    width: 50%;
-    border-right: none;
-  }
-  .div76 h2{
-    font-size: 25px;
-  }
-  .div76 p{
+  .kin44 p{
     font-size: 18px;
   }
-  .div76 button{
-    padding: 10%;
+  .kin461{
+    display: none;
   }
-  .div78{
+  .kin46{
+    width: 100%;
+  }
+  .kin51{
     flex-direction: column;
   }
-  .div77{
+  .kin51 div{
+    width: 100%;
+  }
+  .kin52{
+    padding-bottom: 10%;
+    text-align: center;
+  }
+  .kin52 h2{
+    font-size: 23px;
+  }
+  .kin52 p{
+    font-size: 16px;
+    padding-left: 7%;
+    padding-bottom: 5%;
+    padding-right: 7%;
+  }
+  .kin55{
+    flex-direction: column;
+  }
+  .kin55 div{
+    width: 100%;
+  }
+  .kin56{
+    border-right:none ;
+    border-bottom: 1px solid #3b3440;
+  }
+  .kin58{
+    flex-direction: column;
+  }
+  .kin58 div{
+    width: 100%;
+  }
+  .kin59{
+    border-right:none ;
+    border-bottom: 1px solid #3b3440;
+  }
+  .kin61{
+    border-right:none ;
+    border-bottom: 1px solid #3b3440;
+  }
+  .kin581{
+    flex-direction: column;
+  }
+  .kin581 div{
+    width: 100%;
+  }
+  .kin60{
+    border-right:none ;
+    border-bottom: 1px solid #3b3440;
+  }
+  .kin60{
+    border-right:none ;
+    border-bottom: 1px solid #3b3440;
+  }
+  .kin504{
+    display: none;
+  }
+  .kin505{
+    display: block;
+  }
+  .kin63{
+    width: 50%;
+  }
+  .kin64{
+    width: 50%;
+    border-right: none;
+  }
+  .kin65{
+    width: 50%;
+    border-right: 1px solid #3b3440;
+  }
+  .kin66{
+    width: 50%;
+    border-right: none;
+  }
+  .kin67{
+    width: 50%;
+  }
+  .kin68{
+    width: 50%;
+    border-right: none;
+  }
+  .kin69{
+    width: 50%;
+  }
+  .kin70{
+    width: 50%;
+    border-right: none;
+  }
+  .kin71{
+    width: 50%;
+    border-right: 1px solid #3b3440;
+  }
+  .kin72{
+    width: 50%;
+    border-right: none;
+  }
+  .kin76 h2{
+    font-size: 25px;
+  }
+  .kin76 p{
+    font-size: 18px;
+  }
+  .kin76 button{
+    padding: 10%;
+  }
+  .kin78{
+    flex-direction: column;
+  }
+  .kin77{
     flex-direction: column;
   }
   .p4{
@@ -2138,124 +2216,39 @@ code {
   .code-container{
     display: none;
   }
-  .div54{
+  .kin54{
     padding: 5%;
   }
-  .div59 img{
+  .kin59 img{
     padding: 5%;
   }
-  .div60 img{
+  .kin60 img{
     padding: 5%;
   }
-  .div61 img{
+  .kin61 img{
     padding: 5%;
   }
-  .div56{
+  .kin56{
     padding-left: 0;
   }
-  .div57{
+  .kin57{
     padding-left: 0;
   }
-  .div43 div{
+  .kin43 div{
     width: 90%;
     gap: 5px;
   }
-  .div41 p{
-    font-size: 16px;
-    padding-left: 10%;
-    padding-right: 10%;
-  }
-  .div42 div{
-    width: 40%;
-  }
-  .div42{
-    text-align: center;
-    padding: 5%;
-    justify-content: space-between;
-  }
-  .div42 h1{
-    font-size: 30px;
-  }
-  .div44{
-    width: 45%;
-  }
-  .div44 p{
-    font-size: 18px;
-  }
-  .div461{
-    display: none;
-  }
-  .div46{
-    width: 100%;
-  }
-  .div51{
-    flex-direction: column;
-  }
-  .div51 div{
-    width: 100%;
-  }
-  .div52{
-    padding-bottom: 10%;
-    text-align: center;
-  }
-  .div52 h2{
-    font-size: 23px;
-  }
-  .div52 p{
-    font-size: 16px;
-    padding-left: 7%;
-    padding-bottom: 5%;
-    padding-right: 7%;
-  }
-  .div55{
-    flex-direction: column;
-  }
-  .div55 div{
-    width: 100%;
-  }
-  .div56{
-    border-right:none ;
-    border-bottom: 1px solid #3b3440;
-  }
-  .div58{
-    flex-direction: column;
-  }
-  .div58 div{
-    width: 100%;
-  }
-  .div59{
-    border-right:none ;
-    border-bottom: 1px solid #3b3440;
-  }
-  .div61{
-    border-right:none ;
-    border-bottom: 1px solid #3b3440;
-  }
-  .div581{
-    flex-direction: column;
-  }
-  .div581 div{
-    width: 100%;
-  }
-  .div60{
-    border-right:none ;
-    border-bottom: 1px solid #3b3440;
-  }
-  .div60{
-    border-right:none ;
-    border-bottom: 1px solid #3b3440;
-  }
-  
-  .div43 p{
+  .kin43 p{
     padding-top: 3%;
     font-size: 14px;
   } 
 }
-@media (max-width:376px) 
-  .div7 button{
+@media (max-width:376px) {
+  .sec7 button{
     width: 34%;
     height: 10vh;
   }
   .code-container{
     display: none;
   }
+}
